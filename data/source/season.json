@@ -206,17 +206,21 @@
     1
    ],
    "goals": 1
-  }
- ],
- "next": [
+  },
   {
    "id": "401900442",
-   "kickoff": "2026-11-28T12:15Z",
+   "date": "2026-11-28",
    "league": "ksa.1",
    "opponent": "Al Hazem",
    "ha": "A",
-   "venue": "King Abdullah Sport City Stadium"
-  },
+   "score": [
+    1,
+    0
+   ],
+   "goals": 0
+  }
+ ],
+ "next": [
   {
    "id": "401900441",
    "kickoff": "2026-12-04T17:30Z",
@@ -232,6 +236,14 @@
    "opponent": "Al-Gharafa",
    "ha": "A",
    "venue": "Thani bin Jassim Stadium"
+  },
+  {
+   "id": "401900858",
+   "kickoff": "2026-12-12T17:30Z",
+   "league": "ksa.1",
+   "opponent": "Al Shabab",
+   "ha": "H",
+   "venue": "Al-Awwal Park"
   }
  ]
 }
