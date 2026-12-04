@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-24",
- "total": 987,
+ "asOf": "2026-12-04",
+ "total": 988,
  "goals": [
   {
    "n": 1,
@@ -28549,6 +28549,31 @@
    },
    "src": [
     "espn:401912584"
+   ]
+  },
+  {
+   "n": 988,
+   "id": "2026-12-04-alnassr-al-qadsiah-1",
+   "date": "2026-12-04",
+   "team": "alnassr",
+   "opponent": "Al Qadsiah",
+   "comp": "Saudi Pro League",
+   "compKey": "ksa.1",
+   "season": "2026–27",
+   "ha": "H",
+   "venue": "al-awwal-park",
+   "minute": 61,
+   "score": [
+    1,
+    0
+   ],
+   "final": [
+    1,
+    0
+   ],
+   "penalty": false,
+   "src": [
+    "espn:401900441"
    ]
   }
  ]

@@ -47809,5 +47809,47 @@
    "assisted": false,
    "assistType": null
   }
+ },
+ {
+  "eventId": "401900441",
+  "league": "ksa.1",
+  "team": "alnassr",
+  "kickoff": "2026-12-04T17:30Z",
+  "seasonName": "2026-27 Saudi Pro League",
+  "round": "2026-27 Saudi Pro League",
+  "note": "Saudi Pro League",
+  "opponent": {
+   "id": "22022",
+   "name": "Al Qadsiah"
+  },
+  "designated": "home",
+  "venue": {
+   "id": "10675",
+   "name": "Al-Awwal Park",
+   "city": "King Fahd International Stadium",
+   "country": "Saudi Arabia"
+  },
+  "clock": "61'",
+  "minute": 61,
+  "added": 0,
+  "typeRaw": "Goal",
+  "penalty": false,
+  "scoreBefore": [
+   0,
+   0
+  ],
+  "scoreAfter": [
+   1,
+   0
+  ],
+  "final": [
+   1,
+   0
+  ],
+  "shootout": null,
+  "statusDetail": "FT",
+  "seq": 1,
+  "assist": null,
+  "text": null
  }
 ]
