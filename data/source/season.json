@@ -230,17 +230,21 @@
     0
    ],
    "goals": 1
-  }
- ],
- "next": [
+  },
   {
    "id": "401912567",
-   "kickoff": "2026-12-08T16:00Z",
+   "date": "2026-12-08",
    "league": "afc.champions",
    "opponent": "Al-Gharafa",
    "ha": "A",
-   "venue": "Thani bin Jassim Stadium"
-  },
+   "score": [
+    3,
+    1
+   ],
+   "goals": 0
+  }
+ ],
+ "next": [
   {
    "id": "401900858",
    "kickoff": "2026-12-12T17:30Z",
@@ -256,6 +260,14 @@
    "opponent": "Al Fayha",
    "ha": "A",
    "venue": "Al Majma'a Sport City Stadium"
+  },
+  {
+   "id": "401912622",
+   "kickoff": "2026-12-27T16:00Z",
+   "league": "afc.champions",
+   "opponent": "Al Wasl",
+   "ha": "H",
+   "venue": "Al-Awwal Park"
   }
  ]
 }
