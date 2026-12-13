@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-04",
- "total": 988,
+ "asOf": "2026-12-12",
+ "total": 989,
  "goals": [
   {
    "n": 1,
@@ -28574,6 +28574,31 @@
    "penalty": false,
    "src": [
     "espn:401900441"
+   ]
+  },
+  {
+   "n": 989,
+   "id": "2026-12-12-alnassr-al-shabab-1",
+   "date": "2026-12-12",
+   "team": "alnassr",
+   "opponent": "Al Shabab",
+   "comp": "Saudi Pro League",
+   "compKey": "ksa.1",
+   "season": "2026–27",
+   "ha": "H",
+   "venue": "al-awwal-park",
+   "minute": 58,
+   "score": [
+    1,
+    1
+   ],
+   "final": [
+    2,
+    1
+   ],
+   "penalty": false,
+   "src": [
+    "espn:401900858"
    ]
   }
  ]
