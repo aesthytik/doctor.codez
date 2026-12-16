@@ -254,17 +254,21 @@
     1
    ],
    "goals": 1
-  }
- ],
- "next": [
+  },
   {
    "id": "401900852",
-   "kickoff": "2026-12-16T16:00Z",
+   "date": "2026-12-16",
    "league": "ksa.1",
    "opponent": "Al Fayha",
    "ha": "A",
-   "venue": "Al Majma'a Sport City Stadium"
-  },
+   "score": [
+    4,
+    2
+   ],
+   "goals": 2
+  }
+ ],
+ "next": [
   {
    "id": "401912622",
    "kickoff": "2026-12-27T16:00Z",
@@ -280,6 +284,14 @@
    "opponent": "Al Hilal",
    "ha": "H",
    "venue": "Al-Awwal Park"
+  },
+  {
+   "id": "401900836",
+   "kickoff": "2027-01-07T16:30Z",
+   "league": "ksa.1",
+   "opponent": "Al Fateh",
+   "ha": "A",
+   "venue": "Al Fateh Club Stadium"
   }
  ]
 }

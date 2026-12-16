@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-12",
- "total": 989,
+ "asOf": "2026-12-16",
+ "total": 991,
  "goals": [
   {
    "n": 1,
@@ -28599,6 +28599,56 @@
    "penalty": false,
    "src": [
     "espn:401900858"
+   ]
+  },
+  {
+   "n": 990,
+   "id": "2026-12-16-alnassr-al-fayha-1",
+   "date": "2026-12-16",
+   "team": "alnassr",
+   "opponent": "Al Fayha",
+   "comp": "Saudi Pro League",
+   "compKey": "ksa.1",
+   "season": "2026–27",
+   "ha": "A",
+   "venue": "al-majmaah-sports-city-stadium",
+   "minute": 66,
+   "score": [
+    3,
+    1
+   ],
+   "final": [
+    4,
+    2
+   ],
+   "penalty": false,
+   "src": [
+    "espn:401900852"
+   ]
+  },
+  {
+   "n": 991,
+   "id": "2026-12-16-alnassr-al-fayha-2",
+   "date": "2026-12-16",
+   "team": "alnassr",
+   "opponent": "Al Fayha",
+   "comp": "Saudi Pro League",
+   "compKey": "ksa.1",
+   "season": "2026–27",
+   "ha": "A",
+   "venue": "al-majmaah-sports-city-stadium",
+   "minute": 82,
+   "score": [
+    4,
+    2
+   ],
+   "final": [
+    4,
+    2
+   ],
+   "penalty": false,
+   "src": [
+    "espn:401900852"
    ]
   }
  ]

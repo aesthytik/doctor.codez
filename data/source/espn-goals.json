@@ -47893,5 +47893,89 @@
   "seq": 1,
   "assist": null,
   "text": null
+ },
+ {
+  "eventId": "401900852",
+  "league": "ksa.1",
+  "team": "alnassr",
+  "kickoff": "2026-12-16T16:00Z",
+  "seasonName": "2026-27 Saudi Pro League",
+  "round": "2026-27 Saudi Pro League",
+  "note": "Saudi Pro League",
+  "opponent": {
+   "id": "21827",
+   "name": "Al Fayha"
+  },
+  "designated": "away",
+  "venue": {
+   "id": "10674",
+   "name": "Al Majma'a Sport City Stadium",
+   "city": "Al Majma'ah",
+   "country": "Saudi Arabia"
+  },
+  "clock": "66'",
+  "minute": 66,
+  "added": 0,
+  "typeRaw": "Goal",
+  "penalty": false,
+  "scoreBefore": [
+   2,
+   1
+  ],
+  "scoreAfter": [
+   3,
+   1
+  ],
+  "final": [
+   4,
+   2
+  ],
+  "shootout": null,
+  "statusDetail": "FT",
+  "seq": 1,
+  "assist": null,
+  "text": null
+ },
+ {
+  "eventId": "401900852",
+  "league": "ksa.1",
+  "team": "alnassr",
+  "kickoff": "2026-12-16T16:00Z",
+  "seasonName": "2026-27 Saudi Pro League",
+  "round": "2026-27 Saudi Pro League",
+  "note": "Saudi Pro League",
+  "opponent": {
+   "id": "21827",
+   "name": "Al Fayha"
+  },
+  "designated": "away",
+  "venue": {
+   "id": "10674",
+   "name": "Al Majma'a Sport City Stadium",
+   "city": "Al Majma'ah",
+   "country": "Saudi Arabia"
+  },
+  "clock": "82'",
+  "minute": 82,
+  "added": 0,
+  "typeRaw": "Goal",
+  "penalty": false,
+  "scoreBefore": [
+   3,
+   2
+  ],
+  "scoreAfter": [
+   4,
+   2
+  ],
+  "final": [
+   4,
+   2
+  ],
+  "shootout": null,
+  "statusDetail": "FT",
+  "seq": 2,
+  "assist": null,
+  "text": null
  }
 ]

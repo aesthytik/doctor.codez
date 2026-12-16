@@ -1,12 +1,12 @@
 {
- "total": 989,
+ "total": 991,
  "byTeam": {
   "sporting": 5,
   "manutd": 145,
   "portugal": 146,
   "realmadrid": 450,
   "juventus": 101,
-  "alnassr": 142
+  "alnassr": 144
  },
  "referenceTotal": 985,
  "expectedTotal": 986,
@@ -14,7 +14,7 @@
  "disputedLeftOut": [],
  "superseded": [],
  "explainedDifferences": [
-  "alnassr 2026–27 league: dataset 11, reference 8 (disputed goal 982, counted by rule)"
+  "alnassr 2026–27 league: dataset 13, reference 8 (disputed goal 982, counted by rule)"
  ],
  "differences": [
   "alnassr 2026–27 continental: dataset 2, reference 1"
